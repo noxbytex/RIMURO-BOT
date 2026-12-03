@@ -1,0 +1,7 @@
+# dependências (o npm install recria)
+node_modules/
+
+# dados do WhatsApp: sessão, banco de dados e logs. NUNCA suba isso para o GitHub
+dados/database/
+dados/logs/
+*.log
